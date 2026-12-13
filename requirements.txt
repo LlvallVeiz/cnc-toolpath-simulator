@@ -1,0 +1,3 @@
+# Core simulator: Python standard library only.
+# Optional, only for regenerating assets/preview.png:
+matplotlib>=3.5

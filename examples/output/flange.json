@@ -1,0 +1,603 @@
+{
+  "source": "flange.gcode",
+  "segments": 28,
+  "cutting_segments": 14,
+  "rapid_segments": 14,
+  "cut_distance_mm": 420.424747816416,
+  "rapid_distance_mm": 316.07825868831935,
+  "total_distance_mm": 736.5030065047354,
+  "cut_time_s": 69.70208991364186,
+  "rapid_time_s": 6.04445778527811,
+  "total_time_s": 75.74654769891997,
+  "material_removed_mm3": 7151.325230483623,
+  "bounding_box_mm": {
+    "min": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "max": [
+      90.0,
+      90.0,
+      5.0
+    ],
+    "size": [
+      90.0,
+      90.0,
+      8.0
+    ]
+  },
+  "final_position_mm": [
+    68.0,
+    24.019,
+    5.0
+  ],
+  "tools_used": [
+    2
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "diagnostics": [],
+  "segments_detail": [
+    {
+      "index": 1,
+      "line": 7,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "end_mm": [
+        90.0,
+        50.0,
+        5.0
+      ],
+      "length_mm": 103.0776,
+      "feed_mm_min": 5000.0,
+      "time_s": 1.4036,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 2,
+      "line": 8,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        90.0,
+        50.0,
+        5.0
+      ],
+      "end_mm": [
+        90.0,
+        50.0,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 3,
+      "line": 9,
+      "kind": "arc_ccw",
+      "tool": 2,
+      "start_mm": [
+        90.0,
+        50.0,
+        -3.0
+      ],
+      "end_mm": [
+        90.0,
+        50.0,
+        -3.0
+      ],
+      "length_mm": 251.3274,
+      "feed_mm_min": 500.0,
+      "time_s": 30.176,
+      "material_removed_mm3": 4522.458
+    },
+    {
+      "index": 4,
+      "line": 10,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        90.0,
+        50.0,
+        -3.0
+      ],
+      "end_mm": [
+        90.0,
+        50.0,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 5,
+      "line": 11,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        90.0,
+        50.0,
+        5.0
+      ],
+      "end_mm": [
+        83.0,
+        50.0,
+        5.0
+      ],
+      "length_mm": 7.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.2366,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 6,
+      "line": 12,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        83.0,
+        50.0,
+        5.0
+      ],
+      "end_mm": [
+        83.0,
+        50.0,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 7,
+      "line": 13,
+      "kind": "arc_cw",
+      "tool": 2,
+      "start_mm": [
+        83.0,
+        50.0,
+        -3.0
+      ],
+      "end_mm": [
+        83.0,
+        50.0,
+        -3.0
+      ],
+      "length_mm": 18.8496,
+      "feed_mm_min": 300.0,
+      "time_s": 3.7799,
+      "material_removed_mm3": 339.184
+    },
+    {
+      "index": 8,
+      "line": 14,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        83.0,
+        50.0,
+        -3.0
+      ],
+      "end_mm": [
+        83.0,
+        50.0,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 9,
+      "line": 15,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        83.0,
+        50.0,
+        5.0
+      ],
+      "end_mm": [
+        68.0,
+        75.981,
+        5.0
+      ],
+      "length_mm": 30.0002,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.5267,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 10,
+      "line": 16,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        75.981,
+        5.0
+      ],
+      "end_mm": [
+        68.0,
+        75.981,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 11,
+      "line": 17,
+      "kind": "arc_cw",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        75.981,
+        -3.0
+      ],
+      "end_mm": [
+        68.0,
+        75.981,
+        -3.0
+      ],
+      "length_mm": 18.8496,
+      "feed_mm_min": 300.0,
+      "time_s": 3.7799,
+      "material_removed_mm3": 339.184
+    },
+    {
+      "index": 12,
+      "line": 18,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        75.981,
+        -3.0
+      ],
+      "end_mm": [
+        68.0,
+        75.981,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 13,
+      "line": 19,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        75.981,
+        5.0
+      ],
+      "end_mm": [
+        38.0,
+        75.981,
+        5.0
+      ],
+      "length_mm": 30.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.5267,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 14,
+      "line": 20,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        75.981,
+        5.0
+      ],
+      "end_mm": [
+        38.0,
+        75.981,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 15,
+      "line": 21,
+      "kind": "arc_cw",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        75.981,
+        -3.0
+      ],
+      "end_mm": [
+        38.0,
+        75.981,
+        -3.0
+      ],
+      "length_mm": 18.8496,
+      "feed_mm_min": 300.0,
+      "time_s": 3.7799,
+      "material_removed_mm3": 339.184
+    },
+    {
+      "index": 16,
+      "line": 22,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        75.981,
+        -3.0
+      ],
+      "end_mm": [
+        38.0,
+        75.981,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 17,
+      "line": 23,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        75.981,
+        5.0
+      ],
+      "end_mm": [
+        23.0,
+        50.0,
+        5.0
+      ],
+      "length_mm": 30.0002,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.5267,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 18,
+      "line": 24,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        23.0,
+        50.0,
+        5.0
+      ],
+      "end_mm": [
+        23.0,
+        50.0,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 19,
+      "line": 25,
+      "kind": "arc_cw",
+      "tool": 2,
+      "start_mm": [
+        23.0,
+        50.0,
+        -3.0
+      ],
+      "end_mm": [
+        23.0,
+        50.0,
+        -3.0
+      ],
+      "length_mm": 18.8496,
+      "feed_mm_min": 300.0,
+      "time_s": 3.7799,
+      "material_removed_mm3": 339.184
+    },
+    {
+      "index": 20,
+      "line": 26,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        23.0,
+        50.0,
+        -3.0
+      ],
+      "end_mm": [
+        23.0,
+        50.0,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 21,
+      "line": 27,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        23.0,
+        50.0,
+        5.0
+      ],
+      "end_mm": [
+        38.0,
+        24.019,
+        5.0
+      ],
+      "length_mm": 30.0002,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.5267,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 22,
+      "line": 28,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        24.019,
+        5.0
+      ],
+      "end_mm": [
+        38.0,
+        24.019,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 23,
+      "line": 29,
+      "kind": "arc_cw",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        24.019,
+        -3.0
+      ],
+      "end_mm": [
+        38.0,
+        24.019,
+        -3.0
+      ],
+      "length_mm": 18.8496,
+      "feed_mm_min": 300.0,
+      "time_s": 3.7799,
+      "material_removed_mm3": 339.184
+    },
+    {
+      "index": 24,
+      "line": 30,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        24.019,
+        -3.0
+      ],
+      "end_mm": [
+        38.0,
+        24.019,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 25,
+      "line": 31,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        38.0,
+        24.019,
+        5.0
+      ],
+      "end_mm": [
+        68.0,
+        24.019,
+        5.0
+      ],
+      "length_mm": 30.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.5267,
+      "material_removed_mm3": 0.0
+    },
+    {
+      "index": 26,
+      "line": 32,
+      "kind": "linear",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        24.019,
+        5.0
+      ],
+      "end_mm": [
+        68.0,
+        24.019,
+        -3.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 200.0,
+      "time_s": 2.4067,
+      "material_removed_mm3": 84.823
+    },
+    {
+      "index": 27,
+      "line": 33,
+      "kind": "arc_cw",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        24.019,
+        -3.0
+      ],
+      "end_mm": [
+        68.0,
+        24.019,
+        -3.0
+      ],
+      "length_mm": 18.8496,
+      "feed_mm_min": 300.0,
+      "time_s": 3.7799,
+      "material_removed_mm3": 339.184
+    },
+    {
+      "index": 28,
+      "line": 34,
+      "kind": "rapid",
+      "tool": 2,
+      "start_mm": [
+        68.0,
+        24.019,
+        -3.0
+      ],
+      "end_mm": [
+        68.0,
+        24.019,
+        5.0
+      ],
+      "length_mm": 8.0,
+      "feed_mm_min": 5000.0,
+      "time_s": 0.253,
+      "material_removed_mm3": 0.0
+    }
+  ]
+}

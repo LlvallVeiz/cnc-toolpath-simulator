@@ -1,0 +1,19 @@
+%
+(Engraving: letter L + circle badge, shallow 0.5 mm)
+G21 G17 G90 G54
+T3 M6
+S15000 M3
+G0 X10 Y10 Z3
+G1 Z-0.5 F150
+G1 Y40 F400
+G1 Y10
+G1 X35
+G0 Z3
+G0 X70 Y25
+G1 Z-0.5 F150
+G3 X55 Y25 I-7.5 J0 F400
+G3 X70 Y25 I7.5 J0
+G0 Z3
+M5
+M30
+%

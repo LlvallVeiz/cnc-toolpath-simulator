@@ -1,0 +1,8 @@
+CNC toolpath report: pocket.gcode
+Segments: 12 (10 cutting, 2 rapid)
+Cut distance: 409.00 mm   Rapid distance: 24.00 mm   Total: 433.00 mm
+Estimated time: 43.49s (cut 42.87s, rapid 0.61s)
+Material removed (estimate): 7313.1 mm^3
+Bounding box mm: X 0.00..70.00, Y 0.00..50.00, Z -4.00..5.00
+Tools used: T1
+Diagnostics: 0 error(s), 0 warning(s)

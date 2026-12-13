@@ -1,0 +1,22 @@
+%
+(Pocket: 60 x 40 mm rectangle, two depth passes, 6 mm end mill)
+G21 G17 G90 G54
+T1 M6
+S12000 M3
+M8
+G0 X10 Y10 Z5
+G1 Z-2 F200
+G1 X70 F600
+G1 Y50
+G1 X10
+G1 Y10
+G1 Z-4 F200
+G1 X70 F600
+G1 Y50
+G1 X10
+G1 Y10
+G0 Z5
+M9
+M5
+M30
+%
